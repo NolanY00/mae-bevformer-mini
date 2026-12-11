@@ -1,0 +1,29 @@
+# ===== Python 缓存（任何位置）=====
+__pycache__/
+*.py[cod]
+
+# ===== 模型权重 / 大文件（任何位置）=====
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.mp4
+
+# ===== 编辑器 / 系统文件 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# ===== 数据和输出目录（以 / 开头 = 只匹配这个确切位置）=====
+/bevformer/data/
+/bevformer/data_nuscenes/
+/bevformer/dataset/
+/bevformer/dataset_test/
+/bevformer/demo/
+/bevformer/verify/
+/bevformer/verify_aug/
+/bevformer/work_dir/
+/bevformer/work_dir_smoke/
+/mae/runs/
+/mae/pretrained/

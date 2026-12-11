@@ -1,0 +1,8 @@
+# Inventory only: retain the existing working CUDA-specific torch/torchvision.
+# Do not blindly pip install -r into an existing GPU environment.
+torch>=2.3
+torchvision
+numpy
+Pillow
+nuscenes-devkit
+pytest

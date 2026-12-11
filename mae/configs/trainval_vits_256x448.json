@@ -1,0 +1,4 @@
+{
+  "model": {"image_size": [256, 448], "patch_size": 16, "encoder_embed_dim": 384, "encoder_depth": 12, "encoder_num_heads": 6, "decoder_embed_dim": 256, "decoder_depth": 4, "decoder_num_heads": 8, "mask_ratio": 0.75, "norm_pix_loss": true},
+  "train": {"epochs": 50, "batch_size": 256, "accum_steps": 1, "lr": 0.0015, "min_lr": 0.000001, "warmup_epochs": 5, "weight_decay": 0.05, "grad_clip": 1.0, "workers": 48, "seed": 42, "amp": "bf16", "viz_count": 4}
+}
